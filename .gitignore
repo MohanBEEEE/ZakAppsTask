@@ -1,0 +1,7 @@
+# to ignore target folder
+target/
+
+#to ignore .md files and maven files
+HELP.md
+mvnw
+*.cmd
